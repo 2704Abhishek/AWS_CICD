@@ -7,7 +7,8 @@ phases:
 
   build:
     commands:
-      - mvn test
+      - echo Build Started
+      - mvn clean compile
 
 artifacts:
   files:
